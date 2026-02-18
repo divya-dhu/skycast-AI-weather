@@ -1,0 +1,7 @@
+{
+  "name": "SkyCast AI Weather",
+  "description": "A sophisticated React weather application powered by Gemini AI, featuring real-time weather tracking, historical data analysis, and intelligent insights.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
